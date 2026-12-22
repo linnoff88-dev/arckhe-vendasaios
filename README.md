@@ -1,23 +1,22 @@
-[![arckhe-vendasaios — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vendasaios/)
-
 # arckhe-vendasaios — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-vendasaios](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vendasaios/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-vendasaios/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-vendasaios/](https://linnoff88-dev.github.io/arckhe-vendasaios/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `.claude/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
+- `curso`
+- `index.html`
 
-## Navegação
+## Na mesma família (N10)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-vendasaios/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-vendasaios)
+Outros projetos do núcleo **N10** — Negócios / Marketing / Consultoria com IA:
+
+- [club-portal](https://linnoff88-dev.github.io/arckhe-club-portal/guia/)
+- [crie-seu-metodo](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/guia/)
+- [confere-credito](https://linnoff88-dev.github.io/arckhe-confere-credito/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-vendasaios](https://github.com/linnoff88-dev/arckhe-vendasaios)
+ARCKHÉ AI · [arckhe-vendasaios](https://github.com/linnoff88-dev/arckhe-vendasaios)
